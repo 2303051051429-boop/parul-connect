@@ -65,11 +65,11 @@ export function authLogin(
   password: string
 ): User | null {
   // Hardcoded Admin account
-  if (email === 'Admin@parul.in.ac' && password === 'Admin123') {
+  if (email === 'Admin@parul.ac.in' && password === 'Admin123') {
     return {
       id: 'admin_0',
       name: 'System Admin',
-      email: 'Admin@parul.in.ac',
+      email: 'Admin@parul.ac.in',
       role: 'Admin',
       avatar: 'AD',
       enrollmentId: 'SYS-ADMIN-001',
